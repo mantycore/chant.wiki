@@ -10,6 +10,7 @@ Chant is anonymous, end-to-end encrypted peer to peer instant messaging service.
   - [Working node of the prototype](https://chant.kotobank.ch/)
   - [Instructions to setup server node](https://chant.kotobank.ch/#/4MTHN1j31rnc1qP7iQZZAHWACS6LumRNMnc8HP3e3qbUtJdxV9xFgoUs6t5AYWu4ycNxtY3L1CaW7TYgpSY3MbMf) 
   - [Information on the architecture](https://chant.kotobank.ch/#/4iVzjT8TH9QsKLm3hE5LvakW29Lb9VN1MMvZHpzx5uU6CHCtfoBXrNKdCJmSzQrgnvYXfDsYFxYhgeeNF5x8AKPP)
+- [Miro board](https://miro.com/app/board/o9J_kuGCGHA=/)
 
 ***
 
