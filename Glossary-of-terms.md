@@ -7,5 +7,5 @@ Post: a minimal piece of communication within Chant. Consist of text body and at
 
 ## The Cant
 
-Surah (pl. Suwar): version-controlled post, a collection of Poemata -- post updates.
+Surah (pl. Suwar): version-controlled post, a collection of Poemata -- post updates
 Poema (pl. Poemata): a version of a post. Can be public (Psalm) or private, encrypted for a specific recipient (Haiku).
